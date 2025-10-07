@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dunia McLaren — Revan Faus Fernando</title>
+  <meta name="description" content="Blog lengkap tentang McLaren: sejarah, model, teknologi, motorsport, galeri, dan prospek." />
+  <style>
+    :root{--accent:#ff4d4d;--bg:#0f1724;--card:#0b1220;--muted:#94a3b8;--glass:rgba(255,255,255,0.03)}
+    *{box-sizing:border-box;font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+    body{margin:0;background:linear-gradient(180deg,#071427 0%, #071a26 100%);color:#e6eef8}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 28px;border-bottom:1px solid rgba(255,255,255,0.03)}
+    .brand{display:flex;gap:14px;align-items:center}
+    .brand h1{margin:0;font-size:20px}
+    nav{display:flex;gap:8px;flex-wrap:wrap}
+    nav button{background:transparent;border:0;padding:8px 12px;border-radius:8px;color:var(--muted);cursor:pointer}
+    nav button.active{background:var(--glass);color:#fff}
+    .container{display:grid;grid-template-columns:320px 1fr;gap:20px;padding:28px}
+    aside{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:18px;border-radius:12px;height:calc(100vh - 120px);overflow:auto}
+    .menu h3{margin:0 0 10px 0;color:var(--muted)}
+    .menu a{display:block;color:#cfe8ff;text-decoration:none;padding:8px 10px;border-radius:8px;margin-bottom:6px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:18px;border-radius:12px;margin-bottom:14px}
+    main{padding:6px 6px 40px 6px}
+    .hero{display:flex;gap:18px;align-items:center}
+    .hero img{width:260px;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,0.6)}
+    h2{margin:10px 0;font-size:20px}
+    p{color:var(--muted);line-height:1.6}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:12px}
+    .model{padding:12px;border-radius:10px;background:rgba(255,255,255,0.02)}
+    footer{padding:18px;text-align:center;color:var(--muted);border-top:1px solid rgba(255,255,255,0.02)}
+    .gallery img{width:100%;border-radius:8px}
+    pre{background:#06111a;padding:12px;border-radius:8px;overflow:auto;color:#bfe7ff}
+    @media(max-width:900px){.container{grid-template-columns:1fr}aside{height:auto}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="https://images.openai.com/thumbnails/url/gczcH3icu5meUVJSUGylr5-al1xUWVCSmqJbkpRnoJdeXJJYkpmsl5yfq5-Zm5ieWmxfaAuUsXL0S7F0Tw4JSHapcC9J8StLyTFw83L1jfL1yy0I8Q7N8k_XdarK9y0pcqyIKEpL9vUIVCu2NTQAABn2JY0" alt="McLaren" style="width:56px;border-radius:8px;object-fit:cover"/>
+      <div>
+        <h1>Dunia McLaren</h1>
+        <div style="font-size:12px;color:var(--muted)">Blog oleh Revan Faus Fernando</div>
+      </div>
+    </div>
+    <nav id="topnav"></nav>
+  </header>
+
+  <div class="container">
+    <aside>
+      <div class="card">
+        <h3>Tentang Blog</h3>
+        <p>Blog ini adalah kumpulan materi lengkap tentang McLaren — sejarah, model, teknologi, motorsport, gambar, dan analisis prospek bisnis.</p>
+      </div>
+
+      <div class="card menu">
+        <h3>Menu</h3>
+        <a href="#" data-link="home">Beranda</a>
+        <a href="#" data-link="sejarah">Sejarah</a>
+        <a href="#" data-link="struktur">Struktur & Divisi</a>
+        <a href="#" data-link="teknologi">Inovasi & Teknologi</a>
+        <a href="#" data-link="model">Model & Seri</a>
+        <a href="#" data-link="motorsport">Motorsport</a>
+        <a href="#" data-link="galeri">Galeri</a>
+        <a href="#" data-link="tantangan">Tantangan & Prospek</a>
+        <a href="#" data-link="download">Unduh / Deploy</a>
+      </div>
+
+      <div class="card">
+        <h3>Kontak</h3>
+        <p>Nama: Revan Faus Fernando<br/>Email: <em>gantikan.dengan.email@example.com</em></p>
+      </div>
+    </aside>
+
+    <main id="app">
+      <!-- Content will be injected by JS -->
+    </main>
+  </div>
+
+  <footer>
+    &copy; 2025 Revan Faus Fernando — Blog edukasi tentang McLaren. Siap di-deploy ke GitHub Pages.
+  </footer>
+
+  <script>
+    // --- Data: semua materi singkat (bisa diperluas) ---
+    const DATA = {
+      home: {
+        title: 'Selamat datang di Dunia McLaren',
+        heroText: `Blog lengkap & interaktif mengenai McLaren. Gunakan menu di kiri untuk menavigasi: Sejarah, Struktur, Teknologi, Model, Motorsport, Galeri, dan Prospek.`,
+        image: 'https://images.openai.com/thumbnails/url/PrQX0nicu5meUVJSUGylr5-al1xUWVCSmqJbkpRnoJdeXJJYkpmsl5yfq5-Zm5ieWmxfaAuUsXL0S7F0Tw60dC4oyqwI8vZMS9ZNLs1JjQ_KDowIKi0JcsvKztF1D3byCYyvcKtwT_YPVCu2NTQAACCuJZU'
+      },
+
+      sejarah: {
+        title: 'Sejarah McLaren',
+        content: `Bruce McLaren (Selandia Baru) mendirikan tim pada 1963. Tim McLaren masuk ke Formula 1 sejak 1966. Bruce McLaren meninggal saat uji coba 1970. McLaren Cars didirikan 1985, dan melahirkan ikon McLaren F1 (awal 1990-an). Sejak 2010 McLaren Cars berubah jadi McLaren Automotive. McLaren Group mengoordinasi divisi Racing, Automotive, dan Applied.`
+      },
+
+      struktur: {
+        title: 'Struktur Organisasi & Divisi',
+        content: `McLaren Group (induk) membawahi McLaren Racing (F1 & turunannya), McLaren Automotive (mobil jalan), dan McLaren Applied (teknologi). Fasilitas utama: McLaren Production Centre (MPC) di Woking, dan McLaren Composites Technology Centre (MCTC).` 
+      },
+
+      teknologi: {
+        title: 'Inovasi & Teknologi Kunci',
+        bullets: [
+          'Rangka monocoque serat karbon: ringan dan kaku (pionir di balap).',
+          'Aerodinamika ekstensif: downforce, aero aktif untuk hypercars.',
+          'Mesin performa tinggi: V8 twin-turbo di banyak model; hybrid di hypercar (P1, Artura).',
+          'Sistem kontrol elektronik & perangkat lunak manajemen performa.',
+          'Produksi komposit internal melalui MCTC untuk kontrol kualitas.'
+        ]
+      },
+
+      model: {
+        title: 'Model Terkenal & Seri Produk',
+        intro: 'McLaren membagi portofolio: GT, Super Series, Ultimate/Hypercars. Contoh model terkenal tercantum di bawah.',
+        items: [
+          {name:'F1', note:'Ikon; kursi tengah; V12; era 1990-an.'},
+          {name:'P1', note:'Hypercar hibrida; teknologi flagship.'},
+          {name:'Senna', note:'Didedikasikan untuk performa sirkuit.'},
+          {name:'Speedtail', note:'Hyper-GT dengan top speed besar.'},
+          {name:'720S / 765LT', note:'Super Series; kombinasi ringan dan power.'},
+          {name:'Artura', note:'Hybrid generasi baru; titik masuk elektrifikasi.'}
+        ]
+      },
+
+      motorsport: {
+        title: 'Keberhasilan di Motorsport',
+        content: `McLaren adalah nama besar di ajang Formula 1 (juara dunia pembalap & konstruktor beberapa kali). Selain F1, McLaren pernah aktif di Can-Am, IndyCar, dan balap sport. Teknologi balap memberi dampak langsung ke mobil jalanan.`
+      },
+
+      galeri: {
+        title: 'Galeri McLaren',
+        images: [
+          'https://images.openai.com/thumbnails/url/l3smdnicu5meUVJSUGylr5-al1xUWVCSmqJbkpRnoJdeXJJYkpmsl5yfq5-Zm5ieWmxfaAuUsXL0S7F0Tw7yDs-Md60K8bGMDNPNNo0v9ahws3C3SCkwNUgMz_E0MsssdMyssChwT_RJVyu2NTQAAP9NJJA',
+          'https://images.openai.com/thumbnails/url/sDuujnicu5meUVJSUGylr5-al1xUWVCSmqJbkpRnoJdeXJJYkpmsl5yfq5-Zm5ieWmxfaAuUsXL0S7F0Tw7Ozvf19HHOyUkKcUspd6wyzsrwiXQxsfRKKQ_LLDQy83fzdUpP86z0SE0tVyu2NTQAABKxJTI',
+          'https://images.openai.com/thumbnails/url/PrQX0nicu5meUVJSUGylr5-al1xUWVCSmqJbkpRnoJdeXJJYkpmsl5yfq5-Zm5ieWmxfaAuUsXL0S7F0Tw60dC4oyqwI8vZMS9ZNLs1JjQ_KDowIKi0JcsvKztF1D3byCYyvcKtwT_YPVCu2NTQAACCuJZU'
+        ]
+      },
+
+      tantangan: {
+        title: 'Tantangan & Prospek',
+        points: [
+          'Transisi ke elektrifikasi dan adaptasi teknologi EV.',
+          'Biaya R&D tinggi & kompetisi dari merek lain (Ferrari, Lamborghini, Rimac, Tesla).',
+          'Regulasi emisi yang semakin ketat.',
+          'Peluang: ekspansi pasar global, kolaborasi teknologi, dan segmen hyper-GT/EV performa tinggi.'
+        ]
+      },
+
+      download: {
+        title: 'Unduh & Deploy ke GitHub Pages',
+        steps: [
+          '1. Simpan file ini sebagai index.html di repo GitHub Anda.',
+          '2. Di GitHub: Settings -> Pages -> Source: main branch -> / (root).',
+          '3. Tunggu beberapa menit sampai situs aktif di https://username.github.io/repo-name.',
+          'Catatan: Ganti gambar jika ingin meng-host gambar sendiri.'
+        ]
+      }
+    };
+
+    // --- Render functions ---
+    function renderHome(){
+      const d = DATA.home;
+      return `
+        <section class="card hero">
+          <img src="${d.image}" alt="McLaren Hero">
+          <div>
+            <h2>${d.title}</h2>
+            <p>${d.heroText}</p>
+            <p style="margin-top:10px;color:var(--muted)">Author: <strong>Revan Faus Fernando</strong></p>
+          </div>
+        </section>
+        <section class="card">
+          <h2>Ringkasan Isi</h2>
+          <p>Gunakan menu untuk menjelajah konten: sejarah, struktur organisasi, inovasi teknologi, daftar model terkenal, pencapaian di motorsport, galeri gambar, dan analisis tantangan serta prospek McLaren.</p>
+        </section>
+      `;
+    }
+
+    function renderSejarah(){
+      return `<section class="card"><h2>${DATA.sejarah.title}</h2><p>${DATA.sejarah.content}</p></section>`;
+    }
+
+    function renderStruktur(){
+      return `<section class="card"><h2>${DATA.struktur.title}</h2><p>${DATA.struktur.content}</p></section>`;
+    }
+
+    function renderTeknologi(){
+      return `<section class="card"><h2>${DATA.teknologi.title}</h2><div>` +
+        DATA.teknologi.bullets.map(b=>`<p>• ${b}</p>`).join('') +
+        `</div></section>`;
+    }
+
+    function renderModel(){
+      return `<section class="card"><h2>${DATA.model.title}</h2><p>${DATA.model.intro}</p>
+        <div class="grid">` +
+        DATA.model.items.map(m=>`<div class="model"><h3>${m.name}</h3><p style="color:var(--muted)">${m.note}</p></div>`).join('') +
+        `</div></section>`;
+    }
+
+    function renderMotorsport(){
+      return `<section class="card"><h2>${DATA.motorsport.title}</h2><p>${DATA.motorsport.content}</p></section>`;
+    }
+
+    function renderGaleri(){
+      return `<section class="card"><h2>${DATA.galeri.title}</h2>
+        <div class="gallery grid">` +
+        DATA.galeri.images.map(i=>`<div><img src="${i}" alt="McLaren"></div>`).join('') +
+        `</div></section>`;
+    }
+
+    function renderTantangan(){
+      return `<section class="card"><h2>${DATA.tantangan.title}</h2>` +
+        DATA.tantangan.points.map(p=>`<p>• ${p}</p>`).join('') +
+        `</section>`;
+    }
+
+    function renderDownload(){
+      return `<section class="card"><h2>${DATA.download.title}</h2>` +
+        DATA.download.steps.map(s=>`<p style="color:var(--muted)">${s}</p>`).join('') +
+        `<pre>// Tips: jika ingin gambar local, masukkan folder /assets/img dan update path di &lt;img&gt;.</pre></section>`;
+    }
+
+    // --- Router ---
+    const ROUTES = {
+      home: renderHome,
+      sejarah: renderSejarah,
+      struktur: renderStruktur,
+      teknologi: renderTeknologi,
+      model: renderModel,
+      motorsport: renderMotorsport,
+      galeri: renderGaleri,
+      tantangan: renderTantangan,
+      download: renderDownload
+    };
+
+    function setActive(link){
+      document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+      const btn = document.querySelector(`nav button[data-link="${link}"]`);
+      if(btn) btn.classList.add('active');
+      document.querySelectorAll('aside .menu a').forEach(a=>a.classList.remove('active'));
+      const a = document.querySelector(`aside .menu a[data-link="${link}"]`);
+      if(a) a.classList.add('active');
+    }
+
+    function navigate(name){
+      const main = document.getElementById('app');
+      if(ROUTES[name]){
+        main.innerHTML = ROUTES[name]();
+        setActive(name);
+        history.replaceState(null,'',`#${name}`);
+      }
+    }
+
+    // --- Init nav UI ---
+    (function(){
+      const menu = ['home','sejarah','struktur','teknologi','model','motorsport','galeri','tantangan','download'];
+      const topnav = document.getElementById('topnav');
+      menu.forEach(m=>{
+        const btn = document.createElement('button');
+        btn.textContent = m.charAt(0).toUpperCase()+m.slice(1);
+        btn.setAttribute('data-link',m);
+        btn.addEventListener('click',()=>navigate(m));
+        btn.setAttribute('data-link',m);
+        topnav.appendChild(btn);
+      });
+
+      // aside links
+      document.querySelectorAll('aside .menu a').forEach(a=>{
+        a.addEventListener('click',(e)=>{e.preventDefault();navigate(a.getAttribute('data-link'))});
+      });
+
+      // nav buttons (duplicate targets)
+      document.querySelectorAll('nav button').forEach(b=>{b.addEventListener('click',()=>navigate(b.getAttribute('data-link')))});
+
+      // data-link attr for nav buttons
+      document.querySelectorAll('nav button').forEach((b,i)=>b.setAttribute('data-link',menu[i]));
+
+      // initial route from hash
+      const hash = (location.hash||'#home').replace('#','');
+      navigate(menu.includes(hash)?hash:'home');
+    })();
+  </script>
+</body>
+</html>
